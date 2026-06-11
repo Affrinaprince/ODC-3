@@ -1,0 +1,35 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+ 
+<beans xmlns = "http://www.springframework.org/schema/beans"
+xmlns:context = "http://www.springframework.org/schema/context"
+   xmlns:xsi = "http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation = "http://www.springframework.org/schema/beans
+   http://www.springframework.org/schema/beans/spring-beans.xsd
+   http://www.springframework.org/schema/context
+   http://www.springframework.org/schema/context/spring-context.xsd
+   ">
+   
+   <context:annotation-config/>
+   
+   <bean name = "cohort1" class = "com.cts.autowireexample.Cohort">
+   <property name = "id" value ="009">
+   </property>
+   <property name = "name" value = "crafters">
+   </property>
+   </bean>
+   
+   <bean name = "cohort2" class = "com.cts.autowireexample.Cohort">
+   <property name = "id" value ="010">
+   </property>
+   <property name = "name" value = "coders">
+   </property>
+   </bean>
+   
+   <bean name = "cohort3" class = "com.cts.autowireexample.Cohort">
+   <constructor-arg > <value>011</value> </constructor-arg>
+   <constructor-arg ><value>affri</value></constructor-arg>
+   </bean>
+
+   
+   <bean name = "trainer" class = "com.cts.autowireexample.Teacher" init-method = "init" destroy-method = "destroy"></bean>
+</beans>
